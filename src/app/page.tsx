@@ -1,65 +1,70 @@
-import Image from "next/image";
+import { supabase } from '@/lib/supabase';
+import Navbar from '@/components/Navbar';
+import PromptCard from '@/components/PromptCard';
+import { Search } from 'lucide-react';
 
-export default function Home() {
+export default async function Home() {
+  // 실제 사용시에는 Supabase에서 데이터를 가져옵니다.
+  // const { data: prompts } = await supabase.from('prompts').select('*').order('created_at', { ascending: false });
+  
+  // Mock 데이터 (데모용)
+  const prompts = [
+    {
+      id: '1',
+      title: '고급 Next.js 코드 리뷰어 프롬프트',
+      description: 'Next.js 14 App Router 코드를 분석하고 성능 및 보안 문제를 지적해주는 전문 프롬프트입니다.',
+      body: '# Code Review Prompt\n\nAnalyze the following code...',
+      category: 'Coding',
+      created_at: new Date().toISOString()
+    },
+    {
+      id: '2',
+      title: '창의적인 소설 도입부 생성기',
+      description: '장르와 키워드를 입력하면 독자의 시선을 사로잡는 강력한 소설 도입부를 만들어줍니다.',
+      body: 'Write a novel intro about...',
+      category: 'Writing',
+      created_at: new Date().toISOString()
+    },
+    {
+      id: '3',
+      title: '미드저니 시네마틱 풍경 프롬프트',
+      description: '압도적인 스케일의 시네마틱 풍경 이미지를 얻기 위한 미드저니 v6 전용 프롬프트 조합입니다.',
+      body: '/imagine prompt: Cinematic landscape...',
+      category: 'Image',
+      created_at: new Date().toISOString()
+    }
+  ];
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
+    <main className="min-h-screen bg-gray-50 pt-24 pb-12">
+      <Navbar />
+      
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <header className="mb-12 text-center">
+          <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-4 tracking-tight">
+            세상의 모든 프롬프트를 <span className="text-indigo-600">공유</span>하세요
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+            프롬프트 엔지니어링의 정수를 한곳에서 만나보세요. 
+            원하는 프롬프트를 찾고, 나만의 노하우를 공유하세요.
           </p>
+        </header>
+
+        <div className="relative mb-12 max-w-2xl mx-auto">
+          <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 w-5 h-5" />
+          <input
+            type="text"
+            placeholder="프롬프트 제목, 내용으로 검색..."
+            className="w-full pl-12 pr-4 py-4 rounded-2xl border-none ring-1 ring-gray-200 focus:ring-2 focus:ring-indigo-500 shadow-sm transition-all"
+          />
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {prompts.map((prompt) => (
+            <PromptCard key={prompt.id} prompt={prompt} />
+          ))}
         </div>
-      </main>
-    </div>
+      </div>
+    </main>
   );
 }

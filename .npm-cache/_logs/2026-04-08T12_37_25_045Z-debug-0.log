@@ -1,0 +1,203 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@11.6.2
+2 info using node@v24.12.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/jinyoungchoi/Desktop/vibe/promptshare/.npmrc
+5 silly config load:file:/Users/jinyoungchoi/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install @supabase/supabase-js lucide-react react-markdown remark-gfm clsx tailwind-merge
+8 verbose argv "install" "@supabase/supabase-js" "lucide-react" "react-markdown" "remark-gfm" "clsx" "tailwind-merge" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:/Users/jinyoungchoi/Desktop/vibe/promptshare/.npm-cache/_logs/2026-04-08T12_37_25_045Z-
+10 verbose logfile /Users/jinyoungchoi/Desktop/vibe/promptshare/.npm-cache/_logs/2026-04-08T12_37_25_045Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest @supabase/supabase-js@*
+15 silly packumentCache full:https://registry.npmjs.org/@supabase%2fsupabase-js cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/npm 139ms
+17 http fetch GET 200 https://registry.npmjs.org/@supabase%2fsupabase-js 354ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/@supabase%2fsupabase-js set size:undefined disposed:false
+19 silly fetch manifest lucide-react@*
+20 silly packumentCache full:https://registry.npmjs.org/lucide-react cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/lucide-react 44ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/lucide-react set size:undefined disposed:false
+23 silly fetch manifest react@19.2.4
+24 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/react 197ms (cache miss)
+26 silly packumentCache full:https://registry.npmjs.org/react set size:undefined disposed:false
+27 silly fetch manifest react-markdown@*
+28 silly packumentCache full:https://registry.npmjs.org/react-markdown cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/react-markdown 49ms (cache miss)
+30 silly packumentCache full:https://registry.npmjs.org/react-markdown set size:undefined disposed:false
+31 silly fetch manifest @types/react@^19
+32 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/@types%2freact 62ms (cache miss)
+34 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:undefined disposed:false
+35 silly fetch manifest remark-gfm@*
+36 silly packumentCache full:https://registry.npmjs.org/remark-gfm cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/remark-gfm 109ms (cache miss)
+38 silly packumentCache full:https://registry.npmjs.org/remark-gfm set size:undefined disposed:false
+39 silly fetch manifest clsx@*
+40 silly packumentCache full:https://registry.npmjs.org/clsx cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/clsx 40ms (cache miss)
+42 silly packumentCache full:https://registry.npmjs.org/clsx set size:undefined disposed:false
+43 silly fetch manifest tailwind-merge@*
+44 silly packumentCache full:https://registry.npmjs.org/tailwind-merge cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/tailwind-merge 85ms (cache miss)
+46 silly packumentCache full:https://registry.npmjs.org/tailwind-merge set size:undefined disposed:false
+47 silly placeDep ROOT @supabase/supabase-js@2.102.1 OK for: promptshare@0.1.0 want: *
+48 silly placeDep ROOT clsx@2.1.1 OK for: promptshare@0.1.0 want: *
+49 silly placeDep ROOT lucide-react@1.7.0 OK for: promptshare@0.1.0 want: *
+50 silly placeDep ROOT react-markdown@10.1.0 OK for: promptshare@0.1.0 want: *
+51 silly placeDep ROOT remark-gfm@4.0.1 OK for: promptshare@0.1.0 want: *
+52 silly placeDep ROOT tailwind-merge@3.5.0 OK for: promptshare@0.1.0 want: *
+53 silly fetch manifest @supabase/auth-js@2.102.1
+54 silly packumentCache full:https://registry.npmjs.org/@supabase%2fauth-js cache-miss
+55 silly fetch manifest @supabase/storage-js@2.102.1
+56 silly packumentCache full:https://registry.npmjs.org/@supabase%2fstorage-js cache-miss
+57 silly fetch manifest @supabase/realtime-js@2.102.1
+58 silly packumentCache full:https://registry.npmjs.org/@supabase%2frealtime-js cache-miss
+59 silly fetch manifest @supabase/functions-js@2.102.1
+60 silly packumentCache full:https://registry.npmjs.org/@supabase%2ffunctions-js cache-miss
+61 silly fetch manifest @supabase/postgrest-js@2.102.1
+62 silly packumentCache full:https://registry.npmjs.org/@supabase%2fpostgrest-js cache-miss
+63 silly fetch manifest @types/hast@^3.0.0
+64 silly packumentCache full:https://registry.npmjs.org/@types%2fhast cache-miss
+65 silly fetch manifest @types/mdast@^4.0.0
+66 silly packumentCache full:https://registry.npmjs.org/@types%2fmdast cache-miss
+67 silly fetch manifest devlop@^1.0.0
+68 silly packumentCache full:https://registry.npmjs.org/devlop cache-miss
+69 silly fetch manifest hast-util-to-jsx-runtime@^2.0.0
+70 silly packumentCache full:https://registry.npmjs.org/hast-util-to-jsx-runtime cache-miss
+71 silly fetch manifest html-url-attributes@^3.0.0
+72 silly packumentCache full:https://registry.npmjs.org/html-url-attributes cache-miss
+73 silly fetch manifest mdast-util-to-hast@^13.0.0
+74 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-hast cache-miss
+75 silly fetch manifest remark-parse@^11.0.0
+76 silly packumentCache full:https://registry.npmjs.org/remark-parse cache-miss
+77 silly fetch manifest remark-rehype@^11.0.0
+78 silly packumentCache full:https://registry.npmjs.org/remark-rehype cache-miss
+79 http fetch GET 200 https://registry.npmjs.org/@supabase%2fauth-js 59ms (cache miss)
+80 silly packumentCache full:https://registry.npmjs.org/@supabase%2fauth-js set size:undefined disposed:false
+81 silly fetch manifest unified@^11.0.0
+82 silly packumentCache full:https://registry.npmjs.org/unified cache-miss
+83 http fetch GET 200 https://registry.npmjs.org/@supabase%2fstorage-js 66ms (cache miss)
+84 silly packumentCache full:https://registry.npmjs.org/@supabase%2fstorage-js set size:undefined disposed:false
+85 silly fetch manifest unist-util-visit@^5.0.0
+86 silly packumentCache full:https://registry.npmjs.org/unist-util-visit cache-miss
+87 http fetch GET 200 https://registry.npmjs.org/devlop 77ms (cache miss)
+88 silly packumentCache full:https://registry.npmjs.org/devlop set size:undefined disposed:false
+89 silly fetch manifest vfile@^6.0.0
+90 silly packumentCache full:https://registry.npmjs.org/vfile cache-miss
+91 http fetch GET 200 https://registry.npmjs.org/@types%2fhast 77ms (cache miss)
+92 silly packumentCache full:https://registry.npmjs.org/@types%2fhast set size:undefined disposed:false
+93 silly fetch manifest @types/mdast@^4.0.0
+94 silly packumentCache full:https://registry.npmjs.org/@types%2fmdast cache-miss
+95 http fetch GET 200 https://registry.npmjs.org/remark-rehype 78ms (cache miss)
+96 silly packumentCache full:https://registry.npmjs.org/remark-rehype set size:undefined disposed:false
+97 silly fetch manifest mdast-util-gfm@^3.0.0
+98 silly packumentCache full:https://registry.npmjs.org/mdast-util-gfm cache-miss
+99 http fetch GET 200 https://registry.npmjs.org/remark-parse 78ms (cache miss)
+100 silly packumentCache full:https://registry.npmjs.org/remark-parse set size:undefined disposed:false
+101 silly fetch manifest micromark-extension-gfm@^3.0.0
+102 silly packumentCache full:https://registry.npmjs.org/micromark-extension-gfm cache-miss
+103 http fetch GET 200 https://registry.npmjs.org/mdast-util-to-hast 82ms (cache miss)
+104 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-hast set size:undefined disposed:false
+105 silly fetch manifest remark-stringify@^11.0.0
+106 silly packumentCache full:https://registry.npmjs.org/remark-stringify cache-miss
+107 http fetch GET 200 https://registry.npmjs.org/html-url-attributes 87ms (cache miss)
+108 silly packumentCache full:https://registry.npmjs.org/html-url-attributes set size:undefined disposed:false
+109 silly fetch manifest unified@^11.0.0
+110 silly packumentCache full:https://registry.npmjs.org/unified cache-miss
+111 http fetch GET 200 https://registry.npmjs.org/hast-util-to-jsx-runtime 87ms (cache miss)
+112 silly packumentCache full:https://registry.npmjs.org/hast-util-to-jsx-runtime set size:undefined disposed:false
+113 http fetch GET 200 https://registry.npmjs.org/@types%2fmdast 90ms (cache miss)
+114 silly packumentCache full:https://registry.npmjs.org/@types%2fmdast set size:undefined disposed:false
+115 http fetch GET 200 https://registry.npmjs.org/unist-util-visit 30ms (cache miss)
+116 silly packumentCache full:https://registry.npmjs.org/unist-util-visit set size:undefined disposed:false
+117 http fetch GET 200 https://registry.npmjs.org/@supabase%2fpostgrest-js 102ms (cache miss)
+118 silly packumentCache full:https://registry.npmjs.org/@supabase%2fpostgrest-js set size:undefined disposed:false
+119 http fetch GET 200 https://registry.npmjs.org/unified 48ms (cache miss)
+120 silly packumentCache full:https://registry.npmjs.org/unified set size:undefined disposed:false
+121 http fetch GET 200 https://registry.npmjs.org/mdast-util-gfm 35ms (cache miss)
+122 silly packumentCache full:https://registry.npmjs.org/mdast-util-gfm set size:undefined disposed:false
+123 http fetch GET 200 https://registry.npmjs.org/vfile 38ms (cache miss)
+124 silly packumentCache full:https://registry.npmjs.org/vfile set size:undefined disposed:false
+125 http fetch GET 200 https://registry.npmjs.org/@types%2fmdast 39ms (cache miss)
+126 silly packumentCache full:https://registry.npmjs.org/@types%2fmdast set size:undefined disposed:false
+127 http fetch GET 200 https://registry.npmjs.org/remark-stringify 32ms (cache miss)
+128 silly packumentCache full:https://registry.npmjs.org/remark-stringify set size:undefined disposed:false
+129 http fetch GET 200 https://registry.npmjs.org/unified 50ms (cache miss)
+130 silly packumentCache full:https://registry.npmjs.org/unified set size:undefined disposed:false
+131 http fetch GET 200 https://registry.npmjs.org/@supabase%2frealtime-js 264ms (cache miss)
+132 silly packumentCache full:https://registry.npmjs.org/@supabase%2frealtime-js set size:undefined disposed:false
+133 http fetch GET 200 https://registry.npmjs.org/micromark-extension-gfm 194ms (cache miss)
+134 silly packumentCache full:https://registry.npmjs.org/micromark-extension-gfm set size:undefined disposed:false
+135 http fetch GET 200 https://registry.npmjs.org/@supabase%2ffunctions-js 391ms (cache miss)
+136 silly packumentCache full:https://registry.npmjs.org/@supabase%2ffunctions-js set size:undefined disposed:false
+137 silly placeDep ROOT @supabase/auth-js@2.102.1 OK for: @supabase/supabase-js@2.102.1 want: 2.102.1
+138 silly placeDep ROOT @supabase/functions-js@2.102.1 OK for: @supabase/supabase-js@2.102.1 want: 2.102.1
+139 silly placeDep ROOT @supabase/postgrest-js@2.102.1 OK for: @supabase/supabase-js@2.102.1 want: 2.102.1
+140 silly placeDep ROOT @supabase/realtime-js@2.102.1 OK for: @supabase/supabase-js@2.102.1 want: 2.102.1
+141 silly placeDep ROOT @supabase/storage-js@2.102.1 OK for: @supabase/supabase-js@2.102.1 want: 2.102.1
+142 silly fetch manifest ws@^8.18.2
+143 silly packumentCache full:https://registry.npmjs.org/ws cache-miss
+144 silly fetch manifest @types/ws@^8.18.1
+145 silly packumentCache full:https://registry.npmjs.org/@types%2fws cache-miss
+146 silly fetch manifest @supabase/phoenix@^0.4.0
+147 silly packumentCache full:https://registry.npmjs.org/@supabase%2fphoenix cache-miss
+148 silly fetch manifest iceberg-js@^0.8.1
+149 silly packumentCache full:https://registry.npmjs.org/iceberg-js cache-miss
+150 http fetch GET 200 https://registry.npmjs.org/iceberg-js 37ms (cache miss)
+151 silly packumentCache full:https://registry.npmjs.org/iceberg-js set size:undefined disposed:false
+152 http fetch GET 200 https://registry.npmjs.org/ws 42ms (cache miss)
+153 silly packumentCache full:https://registry.npmjs.org/ws set size:undefined disposed:false
+154 http fetch GET 200 https://registry.npmjs.org/@supabase%2fphoenix 44ms (cache miss)
+155 silly packumentCache full:https://registry.npmjs.org/@supabase%2fphoenix set size:undefined disposed:false
+156 http fetch GET 200 https://registry.npmjs.org/@types%2fws 45ms (cache miss)
+157 silly packumentCache full:https://registry.npmjs.org/@types%2fws set size:undefined disposed:false
+158 silly fetch manifest bufferutil@^4.0.1
+159 silly packumentCache full:https://registry.npmjs.org/bufferutil cache-miss
+160 http fetch GET 200 https://registry.npmjs.org/bufferutil 28ms (cache miss)
+161 silly packumentCache full:https://registry.npmjs.org/bufferutil set size:undefined disposed:false
+162 silly fetch manifest utf-8-validate@>=5.0.2
+163 silly packumentCache full:https://registry.npmjs.org/utf-8-validate cache-miss
+164 http fetch GET 200 https://registry.npmjs.org/utf-8-validate 41ms (cache miss)
+165 silly packumentCache full:https://registry.npmjs.org/utf-8-validate set size:undefined disposed:false
+166 silly placeDep ROOT @supabase/phoenix@0.4.0 OK for: @supabase/realtime-js@2.102.1 want: ^0.4.0
+167 silly placeDep ROOT @types/ws@8.18.1 OK for: @supabase/realtime-js@2.102.1 want: ^8.18.1
+168 silly placeDep ROOT ws@8.20.0 OK for: @supabase/realtime-js@2.102.1 want: ^8.18.2
+169 silly placeDep ROOT iceberg-js@0.8.1 OK for: @supabase/storage-js@2.102.1 want: ^0.8.1
+170 silly fetch manifest @tailwindcss/oxide-linux-arm64-gnu@4.2.2
+171 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm64-gnu cache-miss
+172 http fetch GET 200 https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm64-gnu 73ms (cache miss)
+173 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm64-gnu set size:undefined disposed:false
+174 silly placeDep ROOT @tailwindcss/oxide-linux-arm64-gnu@4.2.2 OK for: @tailwindcss/oxide@4.2.2 want: 4.2.2
+175 verbose stack TypeError: Invalid Version: 
+175 verbose stack     at new SemVer (/usr/local/lib/node_modules/npm/node_modules/semver/classes/semver.js:40:13)
+175 verbose stack     at compare (/usr/local/lib/node_modules/npm/node_modules/semver/functions/compare.js:5:32)
+175 verbose stack     at Object.eq (/usr/local/lib/node_modules/npm/node_modules/semver/functions/eq.js:4:29)
+175 verbose stack     at Node.canDedupe (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/node.js:1140:32)
+175 verbose stack     at PlaceDep.pruneDedupable (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/place-dep.js:426:14)
+175 verbose stack     at new PlaceDep (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/place-dep.js:278:14)
+175 verbose stack     at #buildDepStep (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:945:18)
+175 verbose stack     at async Arborist.buildIdealTree (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:182:7)
+175 verbose stack     at async Promise.all (index 1)
+175 verbose stack     at async Arborist.reify (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:114:5)
+176 error Invalid Version: 
+177 silly unfinished npm timer reify 1775651845238
+178 silly unfinished npm timer reify:loadTrees 1775651845238
+179 silly unfinished npm timer idealTree:buildDeps 1775651845287
+180 silly unfinished npm timer idealTree:node_modules/@tailwindcss/oxide 1775651846788
+181 verbose cwd /Users/jinyoungchoi/Desktop/vibe/promptshare
+182 verbose os Darwin 25.4.0
+183 verbose node v24.12.0
+184 verbose npm  v11.6.2
+185 notice
+185 notice New [33mminor[39m version of npm available! [33m11.6.2[39m -> [34m11.12.1[39m
+185 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v11.12.1[39m
+185 notice To update run: [4mnpm install -g npm@11.12.1[24m
+185 notice  { force: true, Symbol(proc-log.meta): true }
+186 verbose exit 1
+187 verbose code 1
+188 error A complete log of this run can be found in: /Users/jinyoungchoi/Desktop/vibe/promptshare/.npm-cache/_logs/2026-04-08T12_37_25_045Z-debug-0.log
